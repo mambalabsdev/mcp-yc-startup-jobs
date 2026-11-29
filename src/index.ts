@@ -214,7 +214,7 @@ server.registerTool(
       "Get open jobs at Y Combinator startups from Work at a Startup, by role, by company slug, or for every hiring company in a YC batch or industry. Returns one row per job with title, company, YC batch, location, salary, equity, visa, and experience; with job details on, also the full description and skills.",
     annotations: {
       title: "Get Y Combinator startup jobs",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
