@@ -1,0 +1,51 @@
+{
+  "name": "mamba-yc-startup-jobs",
+  "displayName": "Y Combinator Startup Jobs",
+  "version": "1.0.3",
+  "description": "MCP server for Y Combinator Startup Jobs: Work at a Startup jobs by role, company, or YC batch.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/yc-startup-jobs",
+  "repository": "https://github.com/mambalabsdev/mcp-yc-startup-jobs",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "y-combinator",
+    "yc",
+    "work-at-a-startup",
+    "startup-jobs",
+    "jobs",
+    "hiring",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/yc-startup-jobs",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-yc-startup-jobs/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-yc-startup-jobs": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-yc-startup-jobs@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}

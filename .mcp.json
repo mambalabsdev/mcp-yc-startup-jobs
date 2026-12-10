@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-yc-startup-jobs"
+        "@mambalabsdev/mcp-yc-startup-jobs@1.0.3"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
