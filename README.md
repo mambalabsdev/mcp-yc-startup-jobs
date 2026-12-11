@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Y Combinator Startup Jobs actor on Apify. YC st
 
 ## What it does
 
-Takes roles, YC company slugs, YC batches, or YC industries, and returns one row per open job on Work at a Startup with title, company, YC batch, location, salary, equity, visa, and experience. Job details add the full description and skills.
+Takes roles, YC company slugs, YC batches, or YC industries, and returns one row per open job on Work at a Startup with title, company, YC batch, location, salary, equity, visa, and experience, plus founder LinkedIn URLs and the open role count from company pages. Job details add the full description and skills.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
