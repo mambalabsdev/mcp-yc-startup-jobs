@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Y Combinator Startup Jobs actor on Apify. YC startup jobs as rows.
 
+![Y Combinator Startup Jobs output sample](docs/screenshots/yc-startup-jobs.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
