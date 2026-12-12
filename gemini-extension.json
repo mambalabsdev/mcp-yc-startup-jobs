@@ -1,6 +1,6 @@
 {
   "name": "mcp-yc-startup-jobs",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for Y Combinator Startup Jobs: Work at a Startup jobs by role, company, or YC batch.",
   "mcpServers": {
     "mcp-yc-startup-jobs": {
